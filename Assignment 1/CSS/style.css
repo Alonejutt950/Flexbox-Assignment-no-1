@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url(/Assets/Images/2.jpg) no-repeat center center;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+main {
+    flex: 1;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.navbar {
+    display: inline-block;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #ccd2d4;
+    margin: 0 25px;
+    padding: 5px 0;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #ff7200;
+}
+
+header nav {
+    padding: 10px 0;
+    text-align: center;
+
+}
+
+header nav h1 {
+    color: #ff7200;
+    text-align: left;
+    display: inline-block;
+    font-family: sans-serif;
+}
+
+.input-field {
+    color: whitesmoke;
+    font-weight: bold;
+    padding: 8px 5px;
+    display: inline-block;
+    border-color: #ff7200;
+    border-radius: 7px;
+    background: transparent;
+}
+
+.input-field input:hover {
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.input-field input:focus {
+    border-radius: 5px;
+}
+
+.input-field input::placeholder {
+    color: #ccd2d4;
+}
+
+.input-field button {
+    padding: 8px 20px;
+    border-radius: 7px;
+    background-color: #ff7200;
+    color: white;
+    height: 37px;
+    width: 90px;
+    border-left: none;
+}
+
+.input-field button:hover {
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    transition: 0.5s all;
+    background-image: linear-gradient(to right, #0b73b7, rgba(109, 168, 0, 0.71));
+}
+
+.row {
+    display: flex;
+}
+
+.col {
+    flex: 1;
+    flex-direction: column;
+}
+
+.col .card {
+    padding: 25px;
+    border: 1px solid black;
+    border-radius: 15px;
+    width: 250px;
+    height: auto;
+    margin: 150px 0 30px 250px;
+    background-color: black;
+    font-family: sans-serif;
+}
+
+.col .card button {
+    display: block;
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    color: #ff7200;
+    background: white;
+    font-weight: bold;
+    border: none;
+    width: 100%;
+}
+
+.col .card button:hover {
+    transition: 0.5s all;
+    background-image: linear-gradient(to right, #0b73b7, rgba(109, 168, 0, 0.71));
+    color: white;
+}
+
+.col .card input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #ff7200;
+    padding: 10px;
+    margin-bottom: 20px;
+    color: white;
+    outline: none;
+}
+
+.col .card input::placeholder {
+    font-weight: bold;
+}
+
+.col .card .Login-btn {
+    background-color: #ff7200;
+    color: black;
+}
+
+.col .card .Login-btn:hover {
+    transition: 0.5s all;
+    background-image: linear-gradient(to right, #0b73b7, rgba(109, 168, 0, 0.71));
+}
+
+.col .card h4 {
+    color: white;
+    font-weight: normal;
+    text-align: center;
+}
+
+.col .card span {
+    color: #ff7200;
+}
+
+.col .card p {
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    margin-top: 10px;
+}
+
+i {
+    color: #0b73b7;
+}
+
+.social-links a {
+    text-decoration: none;
+}
+
+.social-links a i {
+    font-size: 20px;
+    color: #c4c4c4;
+    border-radius: 25%;
+    padding: 10px 7px;
+    margin-top: 10px;
+}
+
+.social-links a i:hover {
+    background-image: linear-gradient(to right, #0b73b7, rgba(109, 168, 0, 0.71));
+}
+
+.headings {
+    margin: 150px 0 0 80px;
+}
+
+.headings h2 {
+    color: white;
+}
+
+.headings h1 {
+    color: #ff7200;
+}
+
+.headings p {
+    color: white;
+    line-height: 25px;
+    font-family: sans-serif;
+}
+
+.headings button {
+    padding: 10px 35px;
+    border-radius: 10px;
+    background-color: #ff7200;
+    margin-top: 15px;
+}
+
+.headings button:hover {
+    background-image: linear-gradient(to right, #0b73b7, rgba(109, 168, 0, 0.71));
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    transition: 0.5s all;
+    color: white;
+}
+
+footer p {
+    text-align: center;
+    color: white;
+}
+
+footer p span {
+    color: #ff7200;
+    font-weight: bold;
+}
